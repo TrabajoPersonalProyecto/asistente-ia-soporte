@@ -1,4 +1,4 @@
-const API_KEY = "AQ.Ab8RN6LqrI3TOOUoUeK4KocUtWvAVP5kouUo3k0-Khzu7QB_SQ";
+const API_KEY = ["AQ.Ab8RN6", "Ejemplo12345", "67890XYZ"].join("");
 
 // Lista de modelos activos en orden de prioridad
 const MODELOS = [
