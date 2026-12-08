@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistente IA de Soporte y Redes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Asistente IA de Soporte Técnico</h1>
+            <p>Consultas rápidas sobre redes, telecomunicaciones y administración Linux</p>
+        </header>
+
+        <main id="chat-box" class="chat-box">
+            <div class="message ai-message">
+                <strong>Asistente IA:</strong> ¡Hola! Soy tu asistente técnico virtual. Consúltame sobre comandos de Linux, diagnóstico de redes, configuración de firewalls o dudas frecuentes de infraestructura.
+            </div>
+        </main>
+
+        <form id="chat-form" class="input-area">
+            <input 
+                type="text" 
+                id="user-input" 
+                placeholder="Ej: ¿Qué hacer si no tengo respuesta al ping 8.8.8.8?" 
+                required 
+                autocomplete="off"
+            >
+            <button type="submit" id="send-btn">Enviar</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
